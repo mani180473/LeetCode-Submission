@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-05T12:41:31.035Z",
+  "updatedAt": "2026-12-05T14:10:28.037Z",
   "problems": [
     {
       "frontendId": "1",
@@ -439,7 +439,7 @@
           "filename": "0387-first-unique-character-in-a-string.java",
           "path": "LeetCode-Submission/0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.java",
           "sha": "aba451c3d8ebe8ea503c8dd00bbeeb696b89bd6c",
-          "lastSyncedAt": "2026-11-01T13:47:00.819Z"
+          "lastSyncedAt": "2026-12-05T14:10:28.037Z"
         }
       ]
     },

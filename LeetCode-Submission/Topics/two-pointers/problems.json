@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-12T09:03:37.524Z",
+  "updatedAt": "2026-12-28T16:21:59.117Z",
   "problems": [
     {
       "frontendId": "11",
@@ -557,6 +557,14 @@
       "folderPath": "LeetCode-Submission/3794-reverse-string-prefix/",
       "readmePath": "LeetCode-Submission/3794-reverse-string-prefix/README.md",
       "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3794-reverse-string-prefix.java",
+          "path": "LeetCode-Submission/3794-reverse-string-prefix/3794-reverse-string-prefix.java",
+          "sha": "698abf884f0351a66aa11f3afb3a3512a1659910",
+          "lastSyncedAt": "2026-12-28T16:21:59.117Z"
+        },
         {
           "language": "Python3",
           "extension": ".py",

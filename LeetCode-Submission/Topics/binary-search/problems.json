@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-09T09:07:45.892Z",
+  "updatedAt": "2026-12-28T16:34:15.239Z",
   "problems": [
     {
       "frontendId": "33",
@@ -123,7 +123,7 @@
           "filename": "0167-two-sum-ii-input-array-is-sorted.java",
           "path": "LeetCode-Submission/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java",
           "sha": "a48c251db3553581284d9747b12f137ad7dc057c",
-          "lastSyncedAt": "2026-10-14T13:26:35.566Z"
+          "lastSyncedAt": "2026-12-28T16:34:15.239Z"
         }
       ]
     },
